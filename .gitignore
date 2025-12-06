@@ -1,0 +1,52 @@
+# Ignore build outputs
+bin/
+obj/
+Debug/
+Release/
+artifacts/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider/IDE
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Dotnet publish
+publish/
+publish-output/
+
+# Runtime files
+*.deps.json
+*.runtimeconfig.json
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# User-specific files
+*.userprefs
